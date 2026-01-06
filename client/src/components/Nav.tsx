@@ -27,7 +27,7 @@ export function Nav() {
 
           <div className="absolute left-1/2 -translate-x-1/2 text-center cursor-pointer" onClick={() => setLocation("/")}>
             <h1 className="font-display font-black text-2xl tracking-tighter uppercase">
-              Maison<span className="font-light italic ml-1">Archive</span>
+              Axel<span className="font-light italic ml-1">Arigato</span>
             </h1>
           </div>
 

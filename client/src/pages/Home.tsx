@@ -58,9 +58,9 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
             <div className="col-span-1 md:col-span-2">
-              <h2 className="font-display font-bold text-4xl mb-6 uppercase tracking-tighter">Maison Archive</h2>
+              <h2 className="font-display font-bold text-4xl mb-6 uppercase tracking-tighter">Axel Arigato</h2>
               <p className="font-mono text-xs opacity-60 max-w-sm mx-auto md:mx-0 uppercase leading-relaxed">
-                Curated archival fashion from the avant-garde. Deconstructed luxury for the modern collector. EST. 2024.
+                Swedish fashion brand Axel Arigato. Deconstructed luxury for the modern collector. EST. 2014.
               </p>
             </div>
             <div>
@@ -82,7 +82,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 font-mono text-[10px] opacity-30 uppercase tracking-[0.2em]">
-            <p>© 2024 Maison Archive / All rights reserved.</p>
+            <p>© 2024 Axel Arigato / All rights reserved.</p>
             <div className="flex gap-8">
               <a href="#">Privacy</a>
               <a href="#">Terms</a>
